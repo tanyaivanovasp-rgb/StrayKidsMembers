@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фан-клуб STAY — Регистрация и интерактив</title>
+    <link rel="icon" href="img/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="header__logo">STRAY <span class="header__logo-accent">KIDS</span></a>
+            <nav class="nav" id="main-nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="members.html" class="nav__link">Участники</a></li>
+                    <li><a href="discography.html" class="nav__link">Дискография</a></li>
+                    <li><a href="merch.html" class="nav__link">Магазин мерча</a></li>
+                    <li><a href="club.html" class="nav__link nav__link--active">Фан-клуб STAY</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <button type="button" class="theme-toggle" id="theme-toggle-btn">🌙 Тёмная тема</button>
+                <button type="button" class="burger-btn" id="burger-btn" aria-label="Меню">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <div class="container">
+            <section class="section">
+                <h1 class="section__title">Вступить в официальный фан-клуб STAY</h1>
+                <form id="stay-form">
+                    <div class="form-grid">
+                        <div>
+                            <label class="form-group__label" for="stay-name">Ваше имя (никнейм):</label>
+                            <input type="text" id="stay-name" class="form-group__input" placeholder="Например, Крис" required>
+                        </div>
+                        <div>
+                            <label class="form-group__label" for="stay-email">Электронная почта:</label>
+                            <input type="email" id="stay-email" class="form-group__input" placeholder="stay@example.com" required>
+                        </div>
+                        <div>
+                            <label class="form-group__label" for="stay-bias">Любимый участник (биас):</label>
+                            <select id="stay-bias" class="form-group__select">
+                                <option value="Бан Чан">Бан Чан (Bang Chan)</option>
+                                <option value="Ли Ноу">Ли Ноу (Lee Know)</option>
+                                <option value="Чанбин">Чанбин (Changbin)</option>
+                                <option value="Хёнджин">Хёнджин (Hyunjin)</option>
+                                <option value="Хан">Хан (Han)</option>
+                                <option value="Феликс">Феликс (Felix)</option>
+                                <option value="Сынмин">Сынмин (Seungmin)</option>
+                                <option value="Ай Эн">Ай Эн (I.N)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="form-group__label" for="stay-city">Ваш город:</label>
+                            <input type="text" id="stay-city" class="form-group__input" placeholder="Москва" required>
+                        </div>
+                        <div class="form-grid__full">
+                            <label class="form-group__label" for="stay-msg">Пожелание для Stray Kids:</label>
+                            <textarea id="stay-msg" class="form-group__textarea" rows="3" placeholder="Напишите пару слов для группы..." required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="captcha-panel">
+                        <p>Проверка безопасности: введите код <strong id="captcha-code" style="color: var(--color-accent); font-size: 1.15rem;"></strong></p>
+                        <div style="display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap;">
+                            <input type="text" id="captcha-input" class="form-group__input" style="max-width: 200px;" placeholder="Введите код">
+                            <button type="button" id="captcha-check" class="btn btn--outline">Проверить код</button>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="form-submit" class="btn" disabled>Отправить заявку</button>
+                </form>
+            </section>
+
+            <section class="section">
+                <h2 class="section__title">Составить личный плейлист любимых треков</h2>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 15px;">
+                    <input type="text" id="track-input" class="form-group__input" style="max-width: 320px;" placeholder="Название песни (например, LALALALA)">
+                    <button type="button" id="add-track-btn" class="btn">Добавить в список</button>
+                </div>
+                <ul id="custom-tracklist" style="padding-left: 20px;"></ul>
+            </section>
+
+            <section class="section">
+                <h2 class="section__title">Расположение агентства JYP Entertainment (Сеул)</h2>
+                <iframe class="video-frame" src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357ca47a55555555%3A0x83f404863f3fb36a!2sJYP!5e0!3m2!1sru!2sru!4v1793181519588!5m2!1sru!2sru" title="Карта JYP Entertainment"></iframe>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <h3 class="footer__title">Stray Kids Portal</h3>
+                    <p>Клиентская часть информационного интернет-ресурса о группе Stray Kids.</p>
+                </div>
+                <div>
+                    <h3 class="footer__title">Разделы сайта</h3>
+                    <ul class="footer__list">
+                        <li><a href="index.html">Главная страница</a></li>
+                        <li><a href="members.html">Участники группы</a></li>
+                        <li><a href="discography.html">Дискография и клипы</a></li>
+                        <li><a href="merch.html">Магазин мерча</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer__title">Официальные площадки</h3>
+                    <ul class="footer__list">
+                        <li><a href="https://youtube.com" target="_blank">YouTube канал</a></li>
+                        <li><a href="https://spotify.com" target="_blank">Spotify</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Иванова Т.Д. | РТУ МИРЭА, группа ИКБО-23-25</p>
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
